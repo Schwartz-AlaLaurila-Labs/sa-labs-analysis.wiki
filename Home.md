@@ -1,1 +1,1 @@
-https://ala-laurila-lab.gitbooks.io/sa-labs-analysis/conten
+https://ala-laurila-lab.gitbooks.io/sa-labs-analysis/content
